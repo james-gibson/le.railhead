@@ -82,6 +82,15 @@ export const STUDIES: Study[] = [
     note: 'Two arms recorded on OpenTTD 16.0 at d48d693d7f plus a -DRANDOM_DEBUG build. The null map the page describes cannot exist — the engine refuses a world with no town — and the emptiest playable map draws about 22 times a game day. The page’s arms fail; two numbers read from the source come back exact.',
   },
   {
+    slug: 'one-log-many-times',
+    title: 'One log, many times',
+    question: 'With the world, the rules and the command log held fixed, how much of the outcome is the player — and how much is what the player was allowed to know?',
+    stage: 'design',
+    studyUpdated: '2026-11-29',
+    url: `${TEAM.dashboard}studies/one-log-many-times/`,
+    note: 'The position between emergent-agent and coded-rule studies: the rules stay OpenTTD’s, the players are models, and time is a command log cut at a cursor. It turns contested corridors’ open digest decision into an experiment.',
+  },
+  {
     slug: 'contested-corridors',
     title: 'Contested corridors',
     question: 'When three companies converge on the same town, does a dated pre-plan plus a cheap triage tier beat the scripts’ race?',
@@ -144,5 +153,12 @@ export const PUBLICATIONS: Publication[] = [
     change:
       'Draw values are computable from a state plus a count, with no jump-ahead; counts are not computable, because they are world content. And the multiplayer sync check compares a value the client reports, so a client that adopts the server’s seeds before comparing passes without computing anything — which shrinks C3 to what it can actually carry.',
     pin: 'd48d693d7f (engine the probes ran on) · 6158e15 (Railhead context)',
+  },
+  {
+    date: '2026-11-29',
+    study: 'one-log-many-times',
+    change:
+      'A sixth study opened at design stage: coded rules, learned players and multiplicative time, built from Railhead’s sealed state and action log. Hold the world and the log fixed, vary only the information set — fresh, full, briefed, and a future-seeing control — and the digest contested corridors named as an open decision becomes measurable.',
+    pin: '6158e15 (the log, the fork and the replay it would use)',
   },
 ]
