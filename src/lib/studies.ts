@@ -76,19 +76,19 @@ export const STUDIES: Study[] = [
     slug: 'rng-comprehension',
     title: 'RNG comprehension tests',
     question: 'Does the team’s model of OpenTTD’s random generator survive measurement — and which claim fails first?',
-    stage: 'design',
-    studyUpdated: '2026-11-26',
+    stage: 'running',
+    studyUpdated: '2026-11-28',
     url: `${TEAM.dashboard}studies/rng-comprehension/`,
-    note: 'Six probes: the null map, a draw census, the invertible step, the one-word release check, reseed spread, and the prediction sheet. Nothing is run yet.',
+    note: 'Two arms recorded on OpenTTD 16.0 at d48d693d7f plus a -DRANDOM_DEBUG build. The null map the page describes cannot exist — the engine refuses a world with no town — and the emptiest playable map draws about 22 times a game day. The page’s arms fail; two numbers read from the source come back exact.',
   },
   {
     slug: 'contested-corridors',
     title: 'Contested corridors',
     question: 'When three companies converge on the same town, does a dated pre-plan plus a cheap triage tier beat the scripts’ race?',
     stage: 'design',
-    studyUpdated: '2026-11-26',
+    studyUpdated: '2026-11-28',
     url: `${TEAM.dashboard}studies/contested-corridors/`,
-    note: 'Four arms and a plan-time broker. The digest — the typed brief the frontier tier sees — is named as the open design decision, not assumed.',
+    note: 'Four arms and a plan-time broker. The digest — the typed brief the frontier tier sees — is named as the open design decision, not assumed. The corpus question is settled from the harness: a savegame carries no action log, so the corpus is save[n] plus the log slice to save[n+1].',
   },
 ]
 
@@ -123,5 +123,12 @@ export const PUBLICATIONS: Publication[] = [
     change:
       'Two studies opened at design stage, both derived from gibsunas/openttd#80: the RNG probe set and the triage-plus-pre-plan design. In the same cycle, every task spec was re-derived from its seed and the catalog numbers on this site were corrected.',
     pin: '6158e15',
+  },
+  {
+    date: '2026-11-28',
+    study: 'rng-comprehension, contested-corridors',
+    change:
+      'RNG moved to running: P1’s prediction sheet recorded from source, then P2’s two arms run under -DRANDOM_DEBUG. The null map cannot be built — the engine refuses a world with no town — and one town draws about 22 times a game day; the monthly subsidy draw and the day-496 industry draw come back exact. Contested corridors: a savegame carries no action log, so the corpus is save[n] plus the log slice, and the control’s script fleet is still unvendored.',
+    pin: 'd48d693d7f (engine the probes ran on) · 6158e15 (Railhead context)',
   },
 ]
