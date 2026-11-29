@@ -82,6 +82,15 @@ export const STUDIES: Study[] = [
     note: 'Two arms recorded on OpenTTD 16.0 at d48d693d7f plus a -DRANDOM_DEBUG build. The null map the page describes cannot exist — the engine refuses a world with no town — and the emptiest playable map draws about 22 times a game day. The page’s arms fail; two numbers read from the source come back exact.',
   },
   {
+    slug: 'unnamed-clocks',
+    title: 'Unnamed clocks',
+    question: 'What is a tick — and which of the engine’s quantities are counted in which clock?',
+    stage: 'analysis',
+    studyUpdated: '2026-11-29',
+    url: `${TEAM.dashboard}studies/unnamed-clocks/`,
+    note: 'Split out of the RNG study when the economy material outgrew the census. Nothing on it is a run: every number is read from the pin, so it is a checkout analysis — falsifiable by reading, and the list of what a harness must add (rate settings, a price surface, a premium, more than one speed).',
+  },
+  {
     slug: 'one-log-many-times',
     title: 'One log, many times',
     question: 'With the world, the rules and the command log held fixed, how much of the outcome is the player — and how much is what the player was allowed to know?',
@@ -160,5 +169,12 @@ export const PUBLICATIONS: Publication[] = [
     change:
       'A sixth study opened at design stage: coded rules, learned players and multiplicative time, built from Railhead’s sealed state and action log. Hold the world and the log fixed, vary only the information set — fresh, full, briefed, and a future-seeing control — and the digest contested corridors named as an open decision becomes measurable.',
     pin: '6158e15 (the log, the fork and the replay it would use)',
+  },
+  {
+    date: '2026-11-29',
+    study: 'rng-comprehension, unnamed-clocks',
+    change:
+      'The RNG page split in two: the census keeps the arms, the draw classes and the trust argument, and a new page at analysis stage takes the thirteen sections on time and money — three clocks plus a fleet, cargo ageing, one global price, the checkerboard protocol, the toll as a premium, and planes crashing per tick of braking. Both cross-link; the census says which page is a measurement.',
+    pin: 'd48d693d7f (every claim is read from this pin)',
   },
 ]
