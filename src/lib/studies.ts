@@ -138,4 +138,11 @@ export const PUBLICATIONS: Publication[] = [
       'P2 re-run with two towns: the monthly subsidy draw and the industry daily draw do not move, so the count is at least two quantities — timer draws the calendar owns and search draws content owns — and the second is not monotone in content. Also checked from source that no GameScript, AI or admin-port script can override the world generator: scripts get a private Randomizer per owner and the world stream is kept shared on purpose, which sharpens C4 and bounds P4 to the world pair.',
     pin: 'd48d693d7f (engine the probes ran on) · 6158e15 (Railhead context)',
   },
+  {
+    date: '2026-11-29',
+    study: 'rng-comprehension',
+    change:
+      'Draw values are computable from a state plus a count, with no jump-ahead; counts are not computable, because they are world content. And the multiplayer sync check compares a value the client reports, so a client that adopts the server’s seeds before comparing passes without computing anything — which shrinks C3 to what it can actually carry.',
+    pin: 'd48d693d7f (engine the probes ran on) · 6158e15 (Railhead context)',
+  },
 ]
