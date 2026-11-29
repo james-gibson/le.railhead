@@ -12,3 +12,5 @@
 {"event":"rotation","rotation":"r000006","isotope":"rules","subject":"e79b5a7","gates":["build","guard"],"at":"2026-11-29T02:37:16.337Z"}
 {"event":"open","isotope":"studies","note":"RNG to running; corpus defined","at":"2026-11-29T02:37:16.518Z"}
 {"event":"rotation","rotation":"r000007","isotope":"studies","subject":"0cbd5bb","gates":["build","guard","overflow"],"at":"2026-11-29T02:37:16.700Z"}
+{"event":"open","isotope":"studies","note":"two-town arm; script override answer","at":"2026-11-29T03:08:37.431Z"}
+{"event":"rotation","rotation":"r000008","isotope":"studies","subject":"053ad70","gates":["build","guard","overflow"],"at":"2026-11-29T03:08:37.593Z"}
