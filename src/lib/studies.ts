@@ -131,4 +131,11 @@ export const PUBLICATIONS: Publication[] = [
       'RNG moved to running: P1’s prediction sheet recorded from source, then P2’s two arms run under -DRANDOM_DEBUG. The null map cannot be built — the engine refuses a world with no town — and one town draws about 22 times a game day; the monthly subsidy draw and the day-496 industry draw come back exact. Contested corridors: a savegame carries no action log, so the corpus is save[n] plus the log slice, and the control’s script fleet is still unvendored.',
     pin: 'd48d693d7f (engine the probes ran on) · 6158e15 (Railhead context)',
   },
+  {
+    date: '2026-11-29',
+    study: 'rng-comprehension',
+    change:
+      'P2 re-run with two towns: the monthly subsidy draw and the industry daily draw do not move, so the count is at least two quantities — timer draws the calendar owns and search draws content owns — and the second is not monotone in content. Also checked from source that no GameScript, AI or admin-port script can override the world generator: scripts get a private Randomizer per owner and the world stream is kept shared on purpose, which sharpens C4 and bounds P4 to the world pair.',
+    pin: 'd48d693d7f (engine the probes ran on) · 6158e15 (Railhead context)',
+  },
 ]
