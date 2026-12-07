@@ -36,6 +36,13 @@ pin — is published here, with the pin it was read against.
 - **PlopUI**, MIT, as the design system — a different library from the parent's, on purpose. The
   pipeline did not change: that is the claim the swap is here to make checkable.
 
+## The record boundary
+
+This repository owns the **record layer**: the pin, the derived navigation, the rendered pages, the
+studies register and the gap ledger. Railhead's environment, verifier, task catalog and
+`pinballctl` are upstream; this site analyzes and cites them. It does not claim to have built the
+verifier or authored `pinballctl`.
+
 ## What it deliberately is not
 
 No accounts, no analytics, no search, no CMS, no database, and no copy of Railhead's code. The

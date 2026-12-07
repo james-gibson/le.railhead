@@ -9,7 +9,7 @@
   "scripts": {
     "dev": "vite",
     "upstream": "node scripts/upstream.mjs",
-    "build": "node scripts/upstream.mjs && tsc --noEmit && node scripts/contrast.mjs && vite build && vite build --ssr scripts/prerender.tsx --outDir .prerender --emptyOutDir && node .prerender/prerender.js && node scripts/postbuild.mjs && node scripts/overflow.mjs && node scripts/verify-publish.mjs",
+    "build": "node scripts/upstream.mjs && tsc --noEmit && node scripts/contrast.mjs && vite build && vite build --ssr scripts/prerender.tsx --outDir .prerender --emptyOutDir && node .prerender/prerender.js && node scripts/postbuild.mjs && node scripts/overflow.mjs && node scripts/check-rendered-headings.mjs dist && node scripts/verify-publish.mjs",
     "preview": "vite preview",
     "smoke": "vite build --ssr scripts/smoke.tsx --outDir .smoke --emptyOutDir && node .smoke/smoke.js",
     "guard": "node scripts/verify-publish.mjs",
@@ -18,7 +18,9 @@
     "sync": "node scripts/sync-upstream.mjs",
     "rules": "node scripts/sync-upstream.mjs --check",
     "rotation": "node scripts/rotation.mjs",
-    "overflow": "node scripts/overflow.mjs"
+    "overflow": "node scripts/overflow.mjs",
+    "headings": "node scripts/check-rendered-headings.mjs dist",
+    "headings:self-test": "node scripts/check-rendered-headings.mjs --self-test"
   },
   "dependencies": {
     "@plop-ui/fonts": "^0.5.1",
