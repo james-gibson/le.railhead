@@ -14,7 +14,7 @@
  * pairs below are the ones `src/index.css` actually paints, each with the floor
  * its type size has to clear.
  */
-import { readFileSync } from 'node:fs'
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 
 const css = readFileSync('node_modules/@plop-ui/react/dist/styles.css', 'utf8')
 
@@ -101,6 +101,22 @@ for (const pair of pairs) {
     )
   }
 }
+
+// Publish the measurement where the next gate can read it: a dark scheme with
+// no contrast manifest is a finding under DOOM-002 (le.gume#1). This palette
+// answers the reader's mode, so both variants are named.
+mkdirSync('dist', { recursive: true })
+writeFileSync(
+  'dist/contrast.json',
+  `${JSON.stringify(
+    {
+      modes: ['light', 'dark'],
+      pairs: pairs.map((pair) => ({ fg: pair.fg, bg: pair.bg, min: pair.floor, which: pair.which })),
+    },
+    null,
+    2,
+  )}\n`,
+)
 
 /**
  * The numbers above only hold while the CSS keeps its two halves apart: a
